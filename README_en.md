@@ -370,4 +370,8 @@ Built upon the open-source contributions of [OpenPI](https://github.com/Physical
   <sub>2× preview · <a href="docs/media/fast-rua.mp4">Watch at normal speed (55.4 s, 720p, no audio)</a></sub>
 </p>
 
+**[Fast-RUA model inputs and outputs by turn (offline HTML in Chinese, ~9 MB)](docs/fast-rua.html)**
+
+Download the HTML from the file page and open it in a browser. The report includes the task prompt, head-camera observations, generated Python code and execution results across 12 turns. Follow turns 2–6 to match the video from approach through pouring and placement. Later turns show what happened after the clip ends.
+
 </details>

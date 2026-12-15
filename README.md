@@ -368,4 +368,8 @@ QT_QPA_PLATFORM=offscreen /usr/bin/python3 -m pytest -q trajectory_editor/tests
   <sub>2 倍速预览 · <a href="docs/media/fast-rua.mp4">观看原速视频（55.4 秒，720p，静音）</a></sub>
 </p>
 
+**[Fast-RUA 逐轮回顾 · 模型输入与输出（离线 HTML，约 9 MB）](docs/fast-rua.html)**
+
+点击文件页右上角的下载按钮，用浏览器打开保存的 HTML。报告包含 12 轮任务输入、头部相机观测、模型生成的 Python 代码和执行返回。对照视频时，选第 2–6 轮查看双臂从接近目标到倾倒、放杯的过程。报告还保留了视频结束后的操作记录。
+
 </details>
