@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=X1 推理控制台
+Comment=X1 三相机策略预览、pi0.5 绝对动作推理与实机执行
+Exec=/path/to/Bimanual-Pi/x1_inference/launch.sh
+Path=/path/to/Bimanual-Pi
+Icon=applications-science
+Terminal=false
+Categories=Utility;
+StartupNotify=false

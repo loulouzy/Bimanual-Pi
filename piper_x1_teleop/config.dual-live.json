@@ -1,0 +1,15 @@
+{
+  "base_config": "config.left-live-wired.json",
+  "arm_pairing": "cross_side",
+  "arms": {
+    "left": {
+      "interface": "can1",
+      "serial": "0000000000000001"
+    },
+    "right": {
+      "interface": "can0",
+      "serial": "0000000000000002"
+    }
+  },
+  "motion_direction": "mirror_lateral"
+}

@@ -1,0 +1,4 @@
+# GUI uses the same system PyQt5, numpy, scipy and OpenCV as collection.
+# SDK execution reuses piper_x1_teleop/.venv; model serving uses a separate OpenPI environment.
+websockets>=14,<16
+msgpack>=1.0

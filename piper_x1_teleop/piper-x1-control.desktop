@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Piper-X1 控制面板
+Comment=双臂固定零位主从控制，支持原模式与 Ruckig；打开后只读
+Exec=/path/to/Bimanual-Pi/piper_x1_teleop/launch_dual_live.sh
+TryExec=/path/to/Bimanual-Pi/piper_x1_teleop/.venv/bin/python
+Path=/path/to/Bimanual-Pi/piper_x1_teleop
+Icon=applications-engineering
+Terminal=false
+Categories=Utility;
+StartupNotify=false

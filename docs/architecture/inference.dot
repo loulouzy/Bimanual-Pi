@@ -1,0 +1,20 @@
+digraph inference {
+graph [rankdir=TB, bgcolor="#FAFAF7", pad=0.28, nodesep=0.45, ranksep=0.42, fontname="Noto Sans CJK SC", fontsize=15, fontcolor="#263B40", splines=polyline];
+node [shape=box, style="rounded,filled", color="#9BAEB0", fillcolor="#FFFFFF", fontcolor="#183439", fontname="Noto Sans CJK SC", fontsize=13, margin="0.19,0.12"];
+edge [color="#546C70", arrowsize=0.72, fontcolor="#365456", fontname="Noto Sans CJK SC", fontsize=11];
+robot [label="Quanta X1\n头部、左右腕相机与关节反馈", fillcolor="#DDEFE9"];
+stage [label="阶段状态机\n因果三阶段跟踪与提示词切换"];
+obs [label="本次策略请求\n三路 RGB + 14 维状态 + 阶段提示词"];
+model [label="分阶段 π0.5\n预测 50 步绝对动作", fillcolor="#F8EAD9"];
+exec [label="推理控制器\n动作校验、同步或 RTC 调度"];
+sdk [label="SDK 执行进程\n限速、发令、接收回执"];
+log [label="实机 Rollout\n观测、预测、阶段事件与执行回执", fillcolor="#DDEFE9"];
+robot -> stage [label="实测状态"];
+robot -> obs [label="三相机与实测状态"];
+stage -> obs [label="当前提示词"];
+obs -> model [label="WebSocket"];
+model -> exec [label="动作块"];
+exec -> sdk [label="可执行目标"];
+sdk -> robot [label="关节与夹爪命令", constraint=false, color="#AA6A38"];
+obs -> log [style=dashed]; exec -> log [style=dashed]; sdk -> log [style=dashed];
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "id": "scene_ready", "version": 1, "name": "现场就绪检查", "kind": "operator_check",
+      "resources": [], "description": "人工确认杯、物料位姿、物体位置、双臂起始状态和安全空间；每轮/每个策略前重新检查。",
+      "preconditions": [], "completion": "operator_evidence"
+    },
+    {
+      "id": "pour_left", "version": 1, "name": "左侧倾倒（候选）", "kind": "policy",
+      "resources": ["left_arm", "right_arm"],
+      "prompt": "Align and place the left module into the fixture.",
+      "checkpoint": "checkpoints/bimanual_demo_ckpt/4999",
+      "description": "复用现有任务提示词；完整14维双臂策略，尚未登记独立技能实机验收。",
+      "preconditions": ["scene_ready", "fresh_observations", "exclusive_command_owner"],
+      "completion": "operator_evidence", "verification": {"status": "pending"}
+    },
+    {
+      "id": "pour_right", "version": 1, "name": "右侧倾倒（候选）", "kind": "policy",
+      "resources": ["left_arm", "right_arm"],
+      "prompt": "Align and place the right module into the fixture.",
+      "checkpoint": "checkpoints/bimanual_demo_ckpt/4999",
+      "description": "复用现有任务提示词；完整14维双臂策略，尚未登记独立技能实机验收。",
+      "preconditions": ["scene_ready", "fresh_observations", "exclusive_command_owner"],
+      "completion": "operator_evidence", "verification": {"status": "pending"}
+    },
+    {
+      "id": "task_review", "version": 1, "name": "整轮任务验收", "kind": "operator_check",
+      "resources": [], "description": "人工确认最终目标、偏移情况与物体稳定；动作执行结束不能代替任务成功。",
+      "preconditions": [], "completion": "operator_evidence"
+    }
+  ]
+}

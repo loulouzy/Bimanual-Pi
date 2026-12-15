@@ -1,0 +1,23 @@
+digraph deployment {
+graph [rankdir=TB, bgcolor="#FAFAF7", pad=0.28, nodesep=0.45, ranksep=0.42, fontname="Noto Sans CJK SC", fontsize=15, fontcolor="#263B40", splines=polyline];
+node [shape=box, style="rounded,filled", color="#9BAEB0", fillcolor="#FFFFFF", fontcolor="#183439", fontname="Noto Sans CJK SC", fontsize=13, margin="0.19,0.12"];
+edge [color="#546C70", arrowsize=0.72, fontcolor="#365456", fontname="Noto Sans CJK SC", fontsize=11];
+piper [label="Piper 双主臂"];
+robot [label="Quanta X1\n三路相机、双臂与夹爪", fillcolor="#DDEFE9"];
+subgraph cluster_pc {
+  label="操作工作站"; labeljust=l; style="rounded"; color="#A6BCB7"; margin=16;
+  capture [label="示教跟随与采集\nx1_data_collection"];
+  prep [label="轨迹剪辑与训练工作台\ntrajectory_editor · x1_training"];
+  console [label="推理控制台与 SDK 执行进程\nx1_inference"];
+  capture -> prep [label="示教片段"];
+}
+trainer [label="训练服务器\nOpenPI · π0.5 微调", fillcolor="#F8EAD9"];
+server [label="GPU 策略服务\n本机或远端", fillcolor="#F8EAD9"];
+{rank=same; piper; robot;}
+piper -> capture [label="USB-CAN"];
+robot -> capture [label="示教命令与反馈", dir=both];
+robot -> console [label="观测与控制", dir=both];
+prep -> trainer [label="SSH / rsync"];
+trainer -> server [label="检查点"];
+console -> server [label="WebSocket", dir=both];
+}

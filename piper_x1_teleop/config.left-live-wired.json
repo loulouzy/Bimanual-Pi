@@ -1,0 +1,57 @@
+{
+  "robot_address": "192.0.2.10:50051",
+  "leader_can_interface": "can1",
+  "side": "left",
+  "rate_hz": 100.0,
+  "input_timeout_s": 0.4,
+  "feedback_timeout_s": 0.5,
+  "rpc_timeout_s": 0.3,
+  "max_tracking_error_rad": 0.12,
+  "max_solver_step_rad": 0.25,
+  "max_orientation_error_rad": 0.035,
+  "max_speed_rad_s": [
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4
+  ],
+  "max_accel_rad_s2": [
+    1.2,
+    1.2,
+    1.2,
+    1.2,
+    1.2,
+    1.2
+  ],
+  "first_three_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "leader_to_x1_base_rpy_deg": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "live_motion_verified": true,
+  "log_directory": "logs/left-live",
+  "leader_gripper_full_open_m": 0.07,
+  "feedback_ssh_host": "robot-host",
+  "simulation_only": false,
+  "pause_on_input_loss": false,
+  "continuous_follow": true,
+  "enable_live_gripper": true,
+  "direct_joint_targets": true,
+  "tracking_error_grace_s": 0.3,
+  "auto_resync": true,
+  "leader_can_serial": "0000000000000001",
+  "feedback_rate_hz": 100.0,
+  "adaptive_command_rate": true,
+  "continuous_resync": true,
+  "command_rpc_timeout_s": 0.38,
+  "mapping_mode": "absolute",
+  "wait_on_transport_timeout": true,
+  "trajectory_sync_margin_s": 0.005
+}

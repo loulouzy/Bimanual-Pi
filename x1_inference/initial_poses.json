@@ -1,0 +1,58 @@
+{
+  "schema": "x1_training_initial_poses_v1",
+  "dataset": "datasets/soda_water_demos",
+  "units": "rad",
+  "selection": "Observed first-frame joint vector minimizing sum of Euclidean distances to all other first-frame 12-joint vectors across 40 dual-arm pouring soda water demonstrations; grippers excluded",
+  "profiles": {
+    "both_arms": {
+      "prompt": "Pour the soda water into the cup using both arms.",
+      "task_index": 0,
+      "episode_index": 33,
+      "source_parquet": "datasets/soda_water_demos/data/chunk-000/episode_000033.parquet",
+      "frame_index": 0,
+      "timestamp_s": 0.0,
+      "sample_count": 40,
+      "joints": {
+        "left": [
+          0.017065,
+          0.00326,
+          -0.710031,
+          0.710116,
+          -0.053216,
+          0.071908
+        ],
+        "right": [
+          0.120991,
+          0.150903,
+          -0.706196,
+          0.448806,
+          -0.118067,
+          0.02346
+        ]
+      },
+      "recorded_grippers": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "median_joints": [
+        0.004219,
+        0.00326,
+        -0.766787,
+        0.700389,
+        -0.054933,
+        -0.02079,
+        0.018216,
+        0.044485,
+        -0.616843,
+        0.474555,
+        -0.024033,
+        0.001526
+      ],
+      "first_frame_distance_quantiles_rad": [
+        0.3621,
+        0.4469,
+        0.6232
+      ]
+    }
+  }
+}

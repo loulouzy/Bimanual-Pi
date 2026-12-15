@@ -1,0 +1,52 @@
+{
+  "ssh_host": "robot-host",
+  "container": "x1-sdk-server",
+  "output_root": "~/x1_data/demos",
+  "fps": 30,
+  "storage_format": "legacy_files",
+  "raw_image_format": "jpeg",
+  "jpeg_quality": 95,
+  "alignment_delay_s": 0.4,
+  "max_age_s": 0.5,
+  "leader_idle_policy": "hold_last_valid",
+  "camera_max_age_s": 0.2,
+  "camera_gap_timeout_s": 2.0,
+  "camera_queue_depth": 3,
+  "source_reject_timeout_s": 0.5,
+  "max_camera_skew_s": 0.12,
+  "max_clock_uncertainty_s": 0.03,
+  "min_free_gb": 10,
+  "gripper_full_open_m": 0.07,
+  "teleop_config": "../piper_x1_teleop/config.dual-live.json",
+  "arm_pairing": "cross_side",
+  "x1_gripper_full_open": 1.53,
+  "cameras": {
+    "head": {
+      "title": "头部正前方",
+      "topic": "/camera_head_front/color/image_raw/compressed",
+      "type": "compressed"
+    },
+    "left_wrist": {
+      "title": "左腕",
+      "topic": "/camera1/usb_cam1/image_raw/image_compressed",
+      "type": "compressed"
+    },
+    "right_wrist": {
+      "title": "右腕",
+      "topic": "/camera3/usb_cam3/image_raw/image_compressed",
+      "type": "compressed"
+    }
+  },
+  "arms": {
+    "left": {
+      "interface": "can1",
+      "serial": "0000000000000001"
+    },
+    "right": {
+      "interface": "can0",
+      "serial": "0000000000000002"
+    }
+  },
+  "motion_direction": "mirror_lateral",
+  "default_task": "Pour the soda water into the cup using both arms."
+}

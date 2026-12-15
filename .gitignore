@@ -1,0 +1,33 @@
+# Local environments and caches
+.venv
+.venvs
+.venv-*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+*.local.json
+
+# Recordings, datasets, and outputs
+/data/
+/outputs/
+/runs/
+/downloads/
+logs/
+*.log
+*.pid
+*.mcap
+*.bag
+*.parquet
+*.npz
+*.mp4
+!docs/media/*.mp4
+
+# Weights and binary wheels
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.whl
+*.partial

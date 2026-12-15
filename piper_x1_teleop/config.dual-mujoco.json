@@ -1,0 +1,13 @@
+{
+  "base_config": "config.right-mujoco.json",
+  "arms": {
+    "left": {
+      "interface": "can1",
+      "serial": "0000000000000001"
+    },
+    "right": {
+      "interface": "can0",
+      "serial": "0000000000000002"
+    }
+  }
+}

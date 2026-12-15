@@ -1,0 +1,17 @@
+digraph dataset {
+graph [rankdir=TB, bgcolor="#FAFAF7", pad=0.28, nodesep=0.45, ranksep=0.42, fontname="Noto Sans CJK SC", fontsize=15, fontcolor="#263B40", splines=polyline];
+node [shape=box, style="rounded,filled", color="#9BAEB0", fillcolor="#FFFFFF", fontcolor="#183439", fontname="Noto Sans CJK SC", fontsize=13, margin="0.19,0.12"];
+edge [color="#546C70", arrowsize=0.72, fontcolor="#365456", fontname="Noto Sans CJK SC", fontsize=11];
+raw [label="原始示教 episode\n三相机 · 实测状态 · 动作目标", fillcolor="#DDEFE9"];
+review [label="剪辑工程\n保留区间、质量、阶段标签"];
+snapshot [label="导入快照\n原始帧、时间戳"];
+plan [label="已审阅的导出计划\n固定来源、区间和标注版本"];
+export [label="按连续保留区间导出\n对齐图像、状态、动作与逐帧提示词"];
+ds [label="LeRobot v2.1\n三路 MP4 + Parquet + 元数据", fillcolor="#DDEFE9"];
+norm [label="统计状态和段内动作窗\nnorm_stats.json"];
+train [label="分阶段双臂训练\n双臂示教 · 14 维 · H=50", fillcolor="#F8EAD9"];
+raw -> snapshot; raw -> review;
+review -> plan; plan -> export; snapshot -> export;
+export -> ds [label="回读校验通过"];
+ds -> norm; ds -> train; norm -> train;
+}

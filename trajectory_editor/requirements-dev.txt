@@ -1,0 +1,2 @@
+-r requirements-import.txt
+pytest==7.4.4

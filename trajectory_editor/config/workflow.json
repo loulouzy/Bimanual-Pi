@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "local": {
+      "openpi_root": "/path/to/openpi",
+      "model_python": "/path/to/openpi-env/bin/python",
+      "ros_python": "/usr/bin/python3",
+      "raw_data_root": "data/recordings",
+      "correction_root": "data/corrections",
+      "lerobot_home": "data/lerobot_home",
+      "checkpoint_root": "checkpoints",
+      "default_checkpoint": "/path/to/checkpoint"
+    },
+    "remote": {
+      "openpi_root": "/path/to/remote-openpi",
+      "model_python": "/path/to/remote-openpi/.venv/bin/python",
+      "ros_python": "/usr/bin/python3",
+      "raw_data_root": "data/recordings",
+      "correction_root": "data/corrections",
+      "lerobot_home": "data/lerobot_home",
+      "checkpoint_root": "checkpoints",
+      "default_checkpoint": "/path/to/remote-checkpoint"
+    }
+  }
+}

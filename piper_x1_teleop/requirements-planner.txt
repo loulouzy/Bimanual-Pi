@@ -1,0 +1,2 @@
+# Optional dependency: the original control mode works without this package.
+ruckig==0.12.2

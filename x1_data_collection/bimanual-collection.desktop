@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=X1 双臂数据采集
+Comment=X1 头部与双腕相机、Piper 示教动作和 X1 状态采集
+Exec=/path/to/Bimanual-Pi/x1_data_collection/launch.sh
+TryExec=/usr/bin/python3
+Path=/path/to/Bimanual-Pi
+Icon=camera-video
+Terminal=false
+Categories=Utility;
+StartupNotify=false
