@@ -352,7 +352,7 @@ QT_QPA_PLATFORM=offscreen /usr/bin/python3 -m pytest -q trajectory_editor/tests
 
 ## 🤝 致谢
 
-特别感谢抖音创作者 [可lip](https://www.douyin.com/user/MS4wLjABAAAAOLrN9mvM9He6YnJ7OuBxGhdPUwzO-naRnuZivEo-HOY) 的分享。
+特别致谢抖音创作者 [可lip](https://www.douyin.com/user/MS4wLjABAAAAOLrN9mvM9He6YnJ7OuBxGhdPUwzO-naRnuZivEo-HOY) 的分享。
 
 感谢 [OpenPI](https://github.com/Physical-Intelligence/openpi)、[π*₀.₆ / RECAP](https://www.pi.website/blog/pistar06)、[LeRobot](https://github.com/huggingface/lerobot)、[LingBot-Depth](https://github.com/Robbyant/lingbot-depth)、[Ruckig](https://github.com/pantor/ruckig) 与 [AgileX Piper](https://github.com/agilexrobotics/piper_ros) 社区的开源工作。
 
